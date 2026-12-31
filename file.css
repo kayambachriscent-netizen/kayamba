@@ -56,8 +56,8 @@ body {
 .dc {
     min-width: 200px;
     height: 150px;
-    background: linear-gradient(to bottom right, #2f054b, #db6002);
-    color: white;
+    background: linear-gradient(135deg, gold, lightblue);
+    color: purple;
     display: flex;
     justify-content: center;
     align-items: center;
